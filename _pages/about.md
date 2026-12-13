@@ -52,6 +52,8 @@ Only shortlisted candidates will receive an interview invitation within one mont
 <span class='anchor' id='-news'></span>
 # 🔥 News
 
+{% comment %}Add new items at the top of this list, one per line.{% endcomment %}
+{% capture homepage_news %}
 - *2026.12*: &nbsp; Our work on [Robust Human–AI Collaboration in Air Traffic Management](https://arxiv.org/abs/2612.08707), using adversarial reinforcement learning to account for partial adherence to AI advisories, was accepted at AAAI 2027.
 - *2026.12*: &nbsp; Our study of controller decision strategies in complex weather, a step toward personalized AI assistance, was accepted at AICAP 2027.
 - *2026.08*: &nbsp; I joined **The Hong Kong University of Science and Technology (Guangzhou)** as a tenure-track **Assistant Professor** and began establishing the research group **Trustworthy AI for Air Transportation Systems**.
@@ -59,10 +61,6 @@ Only shortlisted candidates will receive an interview invitation within one mont
 - *2026.06*: &nbsp; Call for Papers is open for the first edition of [**Aviation Innovation Conference for the Asia-Pacific (AICAP) 2027**](https://event.ntu.edu.sg/AICAP-2027). Paper submissions, industry exhibitions, and technology demonstrations are very welcome.
 - *2026.05*: &nbsp; Two papers accepted by **IEEE ITSC 2026** on scalable MARL and prediction-then-optimization. Congrats to the first authors, Dr Mingcheng and Dr Yixi.
 - *2026.04*: &nbsp; I was appointed as *Team Lead* for the FlexMAN project, aiming to foster **human–AI hybrid automation** for NextGen Air Traffic Management systems.
-
-<details class="news-more" markdown="1">
-<summary>Earlier news</summary>
-
 - *2026.02*: &nbsp; **Singapore Airshow 2026** — Invited as an exhibitor to showcase the AI-assisted Regional ATFM prototype for aviation stakeholders. Grateful for engaging discussions with colleagues from AIR Lab, MITRE Asia, A*STAR, and SUTD.
 - *2026.01*: &nbsp; **AAMAS 2026** — Full paper accepted for oral presentation on constrained multi-agent reinforcement learning for safe planning. Thanks to all co-authors for the collaboration.
 - *2025.11*: &nbsp; Visited **ETH Zurich** for discussions on multi-agent systems and privacy-preserving decision making with Dr Fan. Looking forward to future collaborations.
@@ -74,8 +72,19 @@ Only shortlisted candidates will receive an interview invitation within one mont
 - *2024.04*: &nbsp; Appointed as Team Lead for the **Singapore–Italy AI4ATM** collaborative project on resilient aircraft operations under convective weather. Grateful to work with Prof. Guglielmo Lulli and his team from Lancaster University, UK.
 - *2023.12*: &nbsp; Joined **ATMRI, NTU** as Research Fellow to work on human–AI teaming for Advanced Air Mobility.
 - *2023.09*: &nbsp; Successfully defended my **Ph.D. thesis** on AI for safe and efficient Urban Air Mobility. Heartfelt thanks to my supervisors Prof. Kin Huat Low, Prof. Chen Lv, and Prof. Vu N. Duong for their guidance and support throughout the journey.
+{% endcapture %}
+{% assign news_newline = '%0A' | url_decode %}
+{% assign news_items = homepage_news | strip | split: news_newline %}
+{{ news_items | slice: 0, 5 | join: news_newline }}
+
+{% if news_items.size > 5 %}
+<details class="news-more" markdown="1">
+<summary>2022 News</summary>
+
+{{ news_items | slice: 5, news_items.size | join: news_newline }}
 
 </details>
+{% endif %}
 
 <span class='anchor' id='-publications'></span>
 # 📝 Publications

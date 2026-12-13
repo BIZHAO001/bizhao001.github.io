@@ -52,6 +52,7 @@ Only shortlisted candidates will receive an interview invitation within one mont
 <span class='anchor' id='-news'></span>
 # 🔥 News
 
+- *2026.12*: &nbsp; Our [work on robust human–AI collaboration in traffic management](https://arxiv.org/abs/2612.08707), using adversarial reinforcement learning to account for partial adherence to AI advisories, was accepted at AAAI 2027.
 - *2026.08*: &nbsp; I joined **The Hong Kong University of Science and Technology (Guangzhou)** as a tenure-track **Assistant Professor** and began establishing the research group **Trustworthy AI for Air Transportation Systems**.
 - *2026.08*: &nbsp; Two papers on safe **AAM–ATM integration**  ([**U-Aerodrome**](https://doi.org/10.1016/j.trc.2025.105506) and [**U-SAFE**](https://doi.org/10.1016/j.ress.2026.113153)) have been accepted for publication in *TR Part-C* and *Reliability Engineering & System Safety*, respectively. Congrats to the team!
 - *2026.06*: &nbsp; Call for Papers is open for the first edition of [**Aviation Innovation Conference for the Asia-Pacific (AICAP) 2027**](https://event.ntu.edu.sg/AICAP-2027). Paper submissions, industry exhibitions, and technology demonstrations are very welcome.

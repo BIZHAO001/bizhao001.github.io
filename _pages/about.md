@@ -79,7 +79,7 @@ Only shortlisted candidates will receive an interview invitation within one mont
 
 {% if news_items.size > 5 %}
 <details class="news-more" markdown="1">
-<summary>Previous News</summary>
+<summary>Earlier News</summary>
 
 {{ news_items | slice: 5, news_items.size | join: news_newline }}
 
